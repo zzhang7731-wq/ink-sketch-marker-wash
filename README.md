@@ -1,5 +1,7 @@
 # 针管笔速写 · 马克笔淡彩 · Ink Sketch & Marker Wash
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+
 一个给 AI 编程/agent 工具用的图像生成 skill：把任意照片变成**针管笔速写 + 局部马克笔淡彩的手绘原稿**——图生图完整保留原图主体结构与构图，钢笔线条为主导，仅局部薄涂淡彩、大面积白纸留白。
 
 > 内容不动、只换媒介：原图还是那张图，只是每一件物体都变成了一根根钢笔线。
