@@ -70,10 +70,6 @@ photograph, 3d render, CGI, oil painting, anime, heavy watercolor bleeding, vivi
 | 静物/单一物体 | 简洁概括轮廓，少量排线 |
 | 想复刻随性凌乱氛围 | 穿插辅助速写结构线，随性草稿感 |
 
-## 关联
-
-本 skill 是 `surreal-pop-collage`（超现实波普拼贴）的**媒介转换变体**——那是「内容改造」（换背景+一个巨物），这是「媒介转换」（不改构图只换画风）。
-
 ## License
 
 MIT
